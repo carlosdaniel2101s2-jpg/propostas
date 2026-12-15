@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Auto Mecânica Menegon | Campinas - SP</title>
+<meta name="description" content="Oficina mecânica no bairro Jardim Santa Genebra, Campinas - SP. Mecânica geral, revisão preventiva e atendimento de confiança. Nota 4,2 no Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0f1114; --bg2:#171a1f; --card:#1d2128; --line:#2a2f38;
+    --text:#eef1f5; --muted:#a3abb8; --accent:#0ea5e9; --accent2:#ffb020; --wa:#25d366;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.5px;line-height:1.1}
+
+  .demo{background:var(--accent2);color:#1a1300;font-size:13px;text-align:center;padding:8px 16px;font-weight:600}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(15,17,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:"Barlow Condensed";font-weight:800;font-size:22px;text-transform:uppercase}
+  .logo-mark{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0369a1);display:grid;place-items:center}
+  .logo small{display:block;font-family:Inter;font-weight:500;font-size:11px;color:var(--muted);letter-spacing:1px;text-transform:uppercase}
+  nav ul{display:flex;gap:28px;list-style:none;font-size:15px;color:var(--muted)}
+  nav ul a:hover{color:var(--text)}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:10px;font-weight:600;font-size:16px;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:var(--wa);color:#06260f;box-shadow:0 8px 24px rgba(37,211,102,.25)}
+  .btn-ghost{border:1px solid var(--line);color:var(--text)}
+  .btn-sm{padding:10px 16px;font-size:14px}
+
+  .hero{position:relative;overflow:hidden;padding:90px 0 80px;
+    background:radial-gradient(900px 500px at 85% 10%,rgba(14,165,233,.22),transparent 60%),
+               radial-gradient(600px 400px at 0% 100%,rgba(255,176,32,.08),transparent 60%),var(--bg)}
+  .hero::after{content:"";position:absolute;inset:0;opacity:.05;pointer-events:none;
+    background-image:repeating-linear-gradient(135deg,#fff 0 2px,transparent 2px 22px)}
+  .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+  .tag{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);padding:6px 14px;border-radius:99px;font-size:13px;color:var(--muted);margin-bottom:22px}
+  .tag b{color:var(--accent2)}
+  .hero h1{font-size:clamp(44px,7vw,78px);font-weight:800}
+  .hero h1 span{color:var(--accent)}
+  .hero p{color:var(--muted);font-size:18px;max-width:540px;margin:20px 0 32px}
+  .cta{display:flex;gap:14px;flex-wrap:wrap}
+  .rating-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px;text-align:center}
+  .rating-card .num{font-family:"Barlow Condensed";font-size:72px;font-weight:800;line-height:1}
+  .stars{color:var(--accent2);font-size:24px;letter-spacing:3px;margin:6px 0}
+  .rating-card p{color:var(--muted);font-size:14px}
+  .rating-card hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+  .mini{display:flex;justify-content:space-around;text-align:center}
+  .mini b{display:block;font-family:"Barlow Condensed";font-size:26px}
+  .mini span{font-size:12px;color:var(--muted)}
+
+  section{padding:84px 0}
+  .head{text-align:center;max-width:640px;margin:0 auto 48px}
+  .head .kicker{color:var(--accent);font-weight:600;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+  .head h2{font-size:clamp(34px,5vw,48px);margin:8px 0 12px}
+  .head p{color:var(--muted)}
+
+  .services{background:var(--bg2)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;transition:border-color .2s,transform .2s}
+  .svc:hover{border-color:var(--accent);transform:translateY(-4px)}
+  .ico{width:52px;height:52px;border-radius:12px;background:rgba(14,165,233,.12);display:grid;place-items:center;margin-bottom:18px}
+  .ico svg{width:26px;height:26px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .svc h3{font-size:24px;margin-bottom:8px}
+  .svc p{color:var(--muted);font-size:15px}
+
+  .why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .why div{border-left:3px solid var(--accent);padding:4px 0 4px 18px}
+  .why h3{font-size:22px;margin-bottom:6px}
+  .why p{color:var(--muted);font-size:15px}
+
+  .reviews{background:var(--bg2)}
+  .rv{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;position:relative}
+  .rv::before{content:"“";position:absolute;top:6px;right:20px;font-size:80px;color:var(--accent);opacity:.25;font-family:Georgia}
+  .rv .stars{font-size:16px}
+  .rv p{margin:10px 0 14px;font-size:16px}
+  .rv span{font-size:13px;color:var(--muted)}
+  .center{text-align:center;margin-top:32px}
+  .link{color:var(--accent2);font-weight:600}
+
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .info{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px}
+  .row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+  .row:last-child{border:0}
+  .row svg{flex:none;width:24px;height:24px;stroke:var(--accent);fill:none;stroke-width:2}
+  .row h4{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-weight:600}
+  table{border-collapse:collapse;width:100%;font-size:15px}
+  td{padding:3px 0}
+  td:last-child{text-align:right;color:var(--muted)}
+  tr.today td{color:var(--accent2);font-weight:600}
+  .map{border-radius:16px;overflow:hidden;border:1px solid var(--line);min-height:420px}
+  .map iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(.3) contrast(1.05)}
+
+  .band{background:linear-gradient(120deg,var(--accent),#0369a1);border-radius:20px;padding:48px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  .band h2{font-size:clamp(30px,4vw,42px)}
+  .band p{opacity:.9}
+  .band .btn-wa{background:#fff;color:#0f1114}
+
+  footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+  .float{position:fixed;right:22px;bottom:22px;z-index:50;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4);animation:pulse 2.4s infinite}
+  .float svg{width:34px;height:34px;fill:#fff}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+  @media(max-width:900px){
+    nav ul{display:none}
+    .hero-grid,.contact-grid{grid-template-columns:1fr}
+    .grid{grid-template-columns:1fr 1fr}
+    .why{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:600px){
+    .grid,.why{grid-template-columns:1fr}
+    .hero{padding:60px 0}
+    section{padding:64px 0}
+    .band{padding:32px}
+    .nav .btn-sm{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo">Proposta de site feita para a Auto Mecânica Menegon: demonstração, não é o site oficial da empresa.</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">
+      <span class="logo-mark">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+      </span>
+      <span>Menegon<small>Auto Mecânica &amp; Funilaria</small></span>
+    </a>
+    <nav><ul>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#diferenciais">Diferenciais</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul></nav>
+    <a class="btn btn-wa btn-sm wa-link" href="#">Chamar no WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">📍 Jardim Santa Genebra · Campinas - SP · <b>★ 4,2 no Google</b></span>
+      <h1>Seu carro em <span>mãos de confiança</span></h1>
+      <p>Mecânica de carros com atendimento honesto, preço justo e serviço entregue no prazo. Traga seu veículo para quem os clientes recomendam.</p>
+      <div class="cta">
+        <a class="btn btn-wa wa-link" href="#">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.79-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43a9.4 9.4 0 0 1 9.42 9.44c0 5.2-4.23 9.42-9.43 9.42M20.07 3.92A11.26 11.26 0 0 0 12.05.6C5.8.6.71 5.68.71 11.94c0 2 .52 3.95 1.52 5.67L.6 23.4l5.92-1.55a11.3 11.3 0 0 0 5.42 1.38h.01c6.25 0 11.34-5.09 11.34-11.34 0-3.03-1.18-5.88-3.32-8.02"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="tel:+5519983871111">📞 (19) 98387-1111</a>
+      </div>
+    </div>
+    <div class="rating-card">
+      <div class="num">4,2</div>
+      <div class="stars">★★★★★</div>
+      <p>Média de <b>175 avaliações</b> de clientes no Google</p>
+      <hr>
+      <div class="mini">
+        <div><b>Seg–Sex</b><span>08h às 17h30</span></div>
+        <div><b>🎨</b><span>Funilaria</span></div>
+        <div><b>🛡️</b><span>Seguradoras</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="servicos">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">O que fazemos</span>
+      <h2>Serviços</h2>
+      <p>Do check-up de rotina ao reparo mais complexo, cuidamos do seu carro com transparência em cada etapa.</p>
+    </div>
+    <div class="grid">
+      <div class="svc"><div class="ico"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><h3>Mecânica geral</h3><p>Diagnóstico e reparo de motor, câmbio e demais sistemas do veículo.</p></div>
+      <div class="svc"><div class="ico"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Revisão preventiva</h3><p>Não deixe a revisão para depois: check-up completo para evitar surpresas na estrada.</p></div>
+      <div class="svc"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></div><h3>Freios e suspensão</h3><p>Pastilhas, discos, amortecedores e alinhamento para rodar com segurança.</p></div>
+      <div class="svc"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></svg></div><h3>Troca de óleo e filtros</h3><p>Óleo e filtros adequados ao seu motor, no intervalo certo.</p></div>
+      <div class="svc"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 22h10M12 18v4M7 9l3 3-3 3M13 15h4"/></svg></div><h3>Diagnóstico</h3><p>Identificamos a causa do problema antes de trocar qualquer peça.</p></div>
+      <div class="svc"><div class="ico"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h3>Funilaria e pintura</h3><p>Reparos de lataria, pintura e acabamento.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="diferenciais">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Por que nos escolher</span>
+      <h2>O que nossos clientes valorizam</h2>
+    </div>
+    <div class="why">
+      <div><h3>Honestidade</h3><p>Orçamento claro e trabalho transparente, sem trocar o que não precisa.</p></div>
+      <div><h3>Preço justo</h3><p>Valor compatível com a qualidade do serviço entregue.</p></div>
+      <div><h3>Prazo cumprido</h3><p>Seu carro entregue no dia combinado.</p></div>
+      <div><h3>Atendemos seguradoras</h3><p>Ajudamos você em todo o processo do sinistro.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="avaliacoes">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Avaliações no Google</span>
+      <h2>Quem leva, recomenda</h2>
+    </div>
+    <div class="grid">
+      <div class="rv"><div class="stars">★★★★★</div><p>O serviço ficou ótimo e entregaram o carro antes do prazo estabelecido.</p><span>Cliente no Google</span></div>
+      <div class="rv"><div class="stars">★★★★★</div><p>Excelentes profissionais, sabem tudo sobre seguros de carros!</p><span>Cliente no Google</span></div>
+      <div class="rv"><div class="stars">★★★★★</div><p>Precisando de profissionais habilitados, honestos e pontuais, leva seu veículo lá.</p><span>Cliente no Google</span></div>
+    </div>
+    <div class="center"><a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Auto+Mec%C3%A2nica+Menegon+Campinas">Ver todas as avaliações no Google →</a></div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Onde estamos</span>
+      <h2>Venha nos visitar</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="info">
+        <div class="row">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div><h4>Endereço</h4><p>Av. Santa Genebra, 117 – Jardim Santa Genebra<br>Campinas – SP, 13080-280</p></div>
+        </div>
+        <div class="row">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <div><h4>Telefone / WhatsApp</h4><p><a href="tel:+5519983871111">(19) 98387-1111</a></p></div>
+        </div>
+        <div class="row">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <div style="flex:1"><h4>Horário de funcionamento</h4>
+            <table id="hours">
+              <tr data-d="1"><td>Segunda</td><td>08:00–11:30 · 13:15–17:30</td></tr>
+              <tr data-d="2"><td>Terça</td><td>08:00–11:30 · 13:15–17:30</td></tr>
+              <tr data-d="3"><td>Quarta</td><td>08:00–11:30 · 13:15–17:30</td></tr>
+              <tr data-d="4"><td>Quinta</td><td>08:00–11:30 · 13:15–17:30</td></tr>
+              <tr data-d="5"><td>Sexta</td><td>08:00–11:30 · 13:15–17:30</td></tr>
+              <tr data-d="6"><td>Sábado</td><td>Fechado</td></tr>
+              <tr data-d="0"><td>Domingo</td><td>Fechado</td></tr>
+            </table>
+          </div>
+        </div>
+        <div class="row" style="border:0;padding-bottom:0">
+          <a class="btn btn-wa wa-link" href="#" style="width:100%;justify-content:center">Falar no WhatsApp agora</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=-22.8519682,-47.0686314&z=16&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h2>Barulho estranho? Luz acesa no painel?</h2>
+        <p>Mande uma mensagem e agende uma avaliação do seu carro.</p>
+      </div>
+      <a class="btn btn-wa wa-link" href="#">Agendar pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y"></span> Auto Mecânica Menegon · Campinas – SP</span>
+    <span>Av. Santa Genebra, 117 – Jardim Santa Genebra</span>
+  </div>
+</footer>
+
+<a class="float wa-link" href="#" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.79-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43a9.4 9.4 0 0 1 9.42 9.44c0 5.2-4.23 9.42-9.43 9.42M20.07 3.92A11.26 11.26 0 0 0 12.05.6C5.8.6.71 5.68.71 11.94c0 2 .52 3.95 1.52 5.67L.6 23.4l5.92-1.55a11.3 11.3 0 0 0 5.42 1.38h.01c6.25 0 11.34-5.09 11.34-11.34 0-3.03-1.18-5.88-3.32-8.02"/></svg>
+</a>
+
+<script>
+  var msg = encodeURIComponent("Olá! Vi o site da Auto Mecânica Menegon e gostaria de agendar uma avaliação do meu carro.");
+  document.querySelectorAll(".wa-link").forEach(function(a){
+    a.href = "https://wa.me/5519983871111?text=" + msg;
+    a.target = "_blank"; a.rel = "noopener";
+  });
+  var d = new Date().getDay();
+  var r = document.querySelector('#hours tr[data-d="'+d+'"]');
+  if (r) r.className = "today";
+  document.getElementById("y").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
